@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 
 import 'package:provider/provider.dart';
+import 'package:test1/auth/signin.dart';
 // import 'package:test1/auth/signup.dart';
 import 'package:test1/home/cart.dart';
 import 'package:test1/home/cart2.dart';
+import 'package:test1/home/home.dart';
 import 'package:test1/home/total.dart';
 // import 'package:test1/home/home.dart';
 // import 'package:test1/home.dart';
@@ -34,7 +36,7 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'smart_home',
      
-      home: Total(),
+      home: cart2(),
     ),
     );
   }

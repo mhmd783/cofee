@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 
-class Cart2 extends StatefulWidget {
-  const Cart2({super.key});
+class cart2 extends StatefulWidget {
+  const cart2({super.key});
 
   @override
-  State<Cart2> createState() => _Cart2();
+  State<cart2> createState() => _Cart2();
 }
 
-class _Cart2 extends State<Cart2> {
+class _Cart2 extends State<cart2> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -19,18 +19,24 @@ class _Cart2 extends State<Cart2> {
           // mainAxisAlignment: MainAxisAlignment.start,
           children: [
           Container(
-            padding: EdgeInsets.all( 10),
-            alignment: Alignment.center,
-            width: 400,
-            height: 300,
-            child: Image.asset('assets/imags/coffeeblock.png'),
+            // color: Colors.black,
+            padding: EdgeInsets.only(top: 10),
+            // alignment: Alignment.center,
+            width: 300,
+            height: 200,
+            child: Image.asset(
+              'assets/imags/total.png',
+              fit: BoxFit.fill,
+            ),
           ),
-          SizedBox(height: 20),
+          SizedBox(height: 20,),
           Padding(
-            padding: const EdgeInsets.only(left: 100),
+            padding: const EdgeInsets.only(left: 120),
             child: Row(
               children: [
                 Column(
+                  mainAxisAlignment: MainAxisAlignment.start,
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     
                     Text(
@@ -78,7 +84,7 @@ class _Cart2 extends State<Cart2> {
             style: TextStyle(fontSize: 20,fontWeight: FontWeight.bold,),)
             
           ),Container(
-            padding: EdgeInsets.only(left: 60, top: 20),
+            padding: EdgeInsets.only(left: 60, top: 2),
             width: double.infinity,
             
             child: Text("Type of Milk",
@@ -146,7 +152,7 @@ class _Cart2 extends State<Cart2> {
             
           ),
           Container(
-            padding: EdgeInsets.only(left: 60, top: 40),
+            padding: EdgeInsets.only(left: 60, top: 4),
             width: double.infinity,
             
             child: Text("Size",
@@ -154,7 +160,7 @@ class _Cart2 extends State<Cart2> {
             
           ),
           Container(
-            padding: EdgeInsets.only(left: 60, top: 20),
+            padding: EdgeInsets.only(left: 60, top: 2),
             width: double.infinity,
             
             child: Row(
@@ -213,7 +219,7 @@ class _Cart2 extends State<Cart2> {
             ),
             
           ),
-          SizedBox(height: 40),
+          SizedBox(height: 10),
           Container(
             width: 310,
             height: 60,

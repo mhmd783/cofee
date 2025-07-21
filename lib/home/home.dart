@@ -53,8 +53,12 @@ class _Home extends State<Home1> {
                     SizedBox(height: 30),
                     Container(
                       child: Row(
+                        mainAxisAlignment: MainAxisAlignment.start,
+                        crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Column(
+                            mainAxisAlignment: MainAxisAlignment.start,
+                        crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(
                                 "hi , naachi",
@@ -74,7 +78,7 @@ class _Home extends State<Home1> {
                               ),
                             ],
                           ),
-                          SizedBox(width: 190),
+                          Expanded(child: SizedBox(width: 140)),
                           Container(
                             width: 56,
                             height: 56,
@@ -92,19 +96,19 @@ class _Home extends State<Home1> {
             ),
             Container(
               child: Container(
-                height: 370,
+                height: 250,
                 width: double.infinity,
                 child: Stack(
                   children: [
                     Positioned(
                       child: Padding(
                         padding: const EdgeInsets.symmetric(
-                          horizontal: 25,
+                          horizontal: 80,
                           vertical: 25,
                         ),
                         child: Container(
-                          height: 370,
-
+                          height: 390,
+                          width: 300,
                           child: Image.asset(
                             'assets/imags/Rectangle.png',
                             fit: BoxFit.cover,
@@ -114,7 +118,7 @@ class _Home extends State<Home1> {
                     ),
                     Positioned(
                       top: 40,
-                      left: 40,
+                      left: 110,
                       child: Container(
                         width: 73,
                         height: 29,
@@ -131,8 +135,8 @@ class _Home extends State<Home1> {
                       ),
                     ),
                     Positioned(
-                      top:120,
-                      left: 90,
+                      top:50,
+                      left: 80,
                       child: Container(
                       margin: EdgeInsets.only(left: 40, top: 80),
                       child: Text(
@@ -147,7 +151,7 @@ class _Home extends State<Home1> {
                   ],
                 ),
               ),
-              height: 375,
+              height: 240,
               width: double.infinity,
               color: const Color.fromARGB(255, 200, 153, 115),
             ),

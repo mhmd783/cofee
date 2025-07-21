@@ -19,17 +19,20 @@ class _Cart1 extends State<Cart1> {
           // mainAxisAlignment: MainAxisAlignment.start,
           children: [
           Container(
-            // padding: EdgeInsets.only(top: 10),
+            padding: EdgeInsets.only(top: 10),
             alignment: Alignment.center,
-            width: 400,
-            height: 300,
+            width: 300,
+            height: 200,
             child: Image.asset('assets/imags/Rectangle.png'),
           ),
+          SizedBox(height: 20,),
           Padding(
-            padding: const EdgeInsets.only(left: 100),
+            padding: const EdgeInsets.only(left: 120),
             child: Row(
               children: [
                 Column(
+                  mainAxisAlignment: MainAxisAlignment.start,
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     
                     Text(
@@ -77,7 +80,7 @@ class _Cart1 extends State<Cart1> {
             style: TextStyle(fontSize: 20,fontWeight: FontWeight.bold,),)
             
           ),Container(
-            padding: EdgeInsets.only(left: 60, top: 20),
+            padding: EdgeInsets.only(left: 60, top: 2),
             width: double.infinity,
             
             child: Text("Type of Milk",
@@ -145,7 +148,7 @@ class _Cart1 extends State<Cart1> {
             
           ),
           Container(
-            padding: EdgeInsets.only(left: 60, top: 40),
+            padding: EdgeInsets.only(left: 60, top: 4),
             width: double.infinity,
             
             child: Text("Size",
@@ -153,7 +156,7 @@ class _Cart1 extends State<Cart1> {
             
           ),
           Container(
-            padding: EdgeInsets.only(left: 60, top: 20),
+            padding: EdgeInsets.only(left: 60, top: 2),
             width: double.infinity,
             
             child: Row(
@@ -212,7 +215,7 @@ class _Cart1 extends State<Cart1> {
             ),
             
           ),
-          SizedBox(height: 40),
+          SizedBox(height: 10),
           Container(
             width: 310,
             height: 60,
