@@ -13,7 +13,7 @@ class _Total extends State<Total> {
     return Scaffold(
       // backgroundColor: Colors.black,
       body: Padding(
-        padding: const EdgeInsets.only(left: 40,top: 100),
+        padding: const EdgeInsets.only(left: 40,top: 50,right: 40),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.start,
           children: [
@@ -25,6 +25,7 @@ class _Total extends State<Total> {
                     // alignment: Alignment.center,
                     // width: 400,
                     height: 100,
+                    width: 100,
                     child: Image.asset('assets/imags/total.png'),
                   ),
                   Container(
@@ -58,7 +59,7 @@ class _Total extends State<Total> {
                       ],
                     ),
                   ),
-                  SizedBox(width: 100),
+                  Expanded(child: SizedBox(width: 100)),
                   Container(
                     height: 30,
                     width: 30,
@@ -91,6 +92,7 @@ class _Total extends State<Total> {
                     // alignment: Alignment.center,
                     // width: 400,
                     height: 100,
+                    width: 100,
                     child: Image.asset('assets/imags/coffeeblock.png'),
                   ),
                   Container(
@@ -124,7 +126,7 @@ class _Total extends State<Total> {
                       ],
                     ),
                   ),
-                  SizedBox(width: 100),
+                  Expanded(child: SizedBox(width: 100)),
                   Container(
                     height: 30,
                     width: 30,
@@ -149,7 +151,7 @@ class _Total extends State<Total> {
                 ],
               ),
             ),
-            SizedBox(height: 150),
+            SizedBox(height: 50),
             Container(
             width: 450,
             height: 1,
@@ -187,7 +189,7 @@ class _Total extends State<Total> {
               ],
             ),
           ),
-          SizedBox(height: 80,),
+          SizedBox(height: 30,),
           Container(
             width: 450,
             // height: 40,
@@ -226,24 +228,29 @@ class _Total extends State<Total> {
               ],
             ),
           ),SizedBox(height: 80,),
-           Container(
-            width: 450,
-            height: 60,
-            decoration: BoxDecoration(
-              color: const Color.fromARGB(255, 231, 160, 37),
-              borderRadius: BorderRadius.circular(20),
-            ),
-            child: Center(
-              child: Text(
-                "Buy now",
-                style: TextStyle(
-                  color: Colors.white,
-                  fontSize: 20,
-                  fontWeight: FontWeight.bold,
+           InkWell( 
+            onTap: () {
+              Navigator.of(context).pushNamed("finish");
+            },
+             child: Container(
+              width: 450, 
+              height: 60,
+              decoration: BoxDecoration(
+                color: const Color.fromARGB(255, 231, 160, 37),
+                borderRadius: BorderRadius.circular(20),
+              ),
+              child: Center(
+                child: Text(
+                  "Buy now",
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                  ),
                 ),
               ),
-            ),
-          )
+                       ),
+           )
           ],
         ),
       ),

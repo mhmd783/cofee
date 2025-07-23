@@ -216,20 +216,26 @@ class _Cart1 extends State<Cart1> {
             
           ),
           SizedBox(height: 10),
-          Container(
-            width: 310,
-            height: 60,
-            decoration: BoxDecoration(
-              color: const Color.fromARGB(255, 231, 160, 37),
-              borderRadius: BorderRadius.circular(20),
-            ),
-            child: Center(
-              child: Text(
-                "Add to Cart",
-                style: TextStyle(
-                  color: Colors.white,
-                  fontSize: 20,
-                  fontWeight: FontWeight.bold,
+          InkWell( 
+            onTap: (){
+              Navigator.of(context).pushNamed("total");
+            },
+
+            child: Container(
+              width: 310,
+              height: 60,
+              decoration: BoxDecoration(
+                color: const Color.fromARGB(255, 231, 160, 37),
+                borderRadius: BorderRadius.circular(20),
+              ),
+              child: Center(
+                child: Text(
+                  "Add to Cart",
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                  ),
                 ),
               ),
             ),
