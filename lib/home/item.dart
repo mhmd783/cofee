@@ -1,28 +1,30 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+
 class buildCoffeeCard extends StatelessWidget {
-  const buildCoffeeCard({super.key, required this.image, required this.title, required this.subtitle, required this.price, required this.pagePath});
+  const buildCoffeeCard({
+    super.key,
+    required this.image,
+    required this.title,
+    required this.subtitle,
+    required this.price,
+    required this.pagePath,
+  });
   final String image;
   final String title;
   final String subtitle;
   final String price;
-final String pagePath;
+  final String pagePath;
   @override
   Widget build(BuildContext context) {
-
-
     return Container(
       width: 160,
-      margin: EdgeInsets.only(right: 16),
+      margin: EdgeInsets.all(8),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(8),
         color: Color(0xffA06839),
         boxShadow: [
-          BoxShadow(
-            color: Colors.black12,
-            blurRadius: 8,
-            offset: Offset(0, 4),
-          ),
+          BoxShadow(color: Colors.black12, blurRadius: 8, offset: Offset(0, 4)),
         ],
       ),
       child: Column(
@@ -32,7 +34,7 @@ final String pagePath;
             borderRadius: BorderRadius.vertical(top: Radius.circular(8)),
             child: Stack(
               children: [
-                Image.asset(
+                Image.network(
                   image,
                   height: 110,
                   width: double.infinity,
@@ -47,11 +49,7 @@ final String pagePath;
                       color: Color(0xffA06839),
                       shape: BoxShape.circle,
                     ),
-                    child: Icon(
-                      Icons.favorite,
-                      size: 14,
-                      color: Colors.white,
-                    ),
+                    child: Icon(Icons.favorite, size: 14, color: Colors.white),
                   ),
                 ),
               ],
@@ -64,7 +62,7 @@ final String pagePath;
               style: TextStyle(
                 fontSize: 20,
                 fontWeight: FontWeight.bold,
-                color: Colors.white
+                color: Colors.white,
               ),
             ),
           ),
@@ -72,11 +70,7 @@ final String pagePath;
             padding: const EdgeInsets.symmetric(horizontal: 10),
             child: Text(
               subtitle,
-              style: TextStyle(
-                fontSize: 12,
-                color: Colors.white,
-
-              ),
+              style: TextStyle(fontSize: 12, color: Colors.white),
             ),
           ),
           Spacer(),
@@ -85,7 +79,10 @@ final String pagePath;
             child: Row(
               children: [
                 Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 2),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 10,
+                    vertical: 2,
+                  ),
                   child: Text(
                     price,
                     style: TextStyle(
@@ -102,16 +99,11 @@ final String pagePath;
                     height: 32,
                     width: 32,
                     decoration: BoxDecoration(
-
                       color: Color(0xffE7A025),
-                      borderRadius:BorderRadius.circular(8) ,
+                      borderRadius: BorderRadius.circular(8),
                     ),
                     child: IconButton(
-                      icon: Icon(
-                        Icons.add,
-                        size: 16,
-                        color:Colors.white,
-                      ),
+                      icon: Icon(Icons.add, size: 16, color: Colors.white),
                       onPressed: () {
                         // Navigator.pushNamed(context, pagePath);
                         Navigator.of(context).pushNamed("cart1");
@@ -122,8 +114,6 @@ final String pagePath;
               ],
             ),
           ),
-
-
         ],
       ),
     );

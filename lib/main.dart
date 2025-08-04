@@ -5,21 +5,13 @@ import 'package:test1/auth/signin.dart';
 import 'package:test1/auth/signup.dart';
 import 'package:test1/bording1.dart';
 import 'package:test1/home.dart';
-// import 'package:test1/auth/signup.dart';
 import 'package:test1/home/cart.dart';
 import 'package:test1/home/cart2.dart';
 import 'package:test1/home/finish.dart';
 import 'package:test1/home/home.dart';
 import 'package:test1/home/total.dart';
-// import 'package:test1/home/home.dart';
-// import 'package:test1/home.dart';
-// import 'package:test1/home/home.dart';
-
-// import 'package:test1/bording1.dart';
-// import 'package:test1/home.dart';
 import 'package:test1/model/cart.dart';
 import 'package:test1/prov/prov.dart';
-// import 'package:test1/auth/signin.dart';
 
 
 void main() {
@@ -50,7 +42,6 @@ class MyApp extends StatelessWidget {
           "total":(context)=>Total(),
           "finish":(context)=>OrderSuccessPage(),
         },
-       
         home: Signin(),
       
       ),
